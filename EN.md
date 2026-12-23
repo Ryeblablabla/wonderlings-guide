@@ -1,6 +1,6 @@
 # Wonderlings · A field guide to your first catches
 
-**[Play in English](https://i18n.koudaiclick.com/) · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide)**
+**[Play in English](https://i18n.koudaiclick.com/) · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide)** · [Press kit](press/README.md)
 
 Catch creatures in your browser and build a party that keeps exploring for a while after you close the tab. Evolution adds a teammate. You can put both forms in the same party.
 

@@ -1,6 +1,6 @@
 # 精灵奇想物语 · 抓宠手册
 
-**[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[English game](https://i18n.koudaiclick.com/)　·　[English guide](EN.md)**
+**[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[English game](https://i18n.koudaiclick.com/)　·　[English guide](EN.md)**　·　[媒体与上架素材](press/README.md)
 
 在浏览器里拖球抓宠，关掉网页也能挂机一段时间。进化后原形还在，可以跟进化后的自己一起上场。
 
