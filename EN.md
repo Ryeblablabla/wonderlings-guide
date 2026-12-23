@@ -21,6 +21,17 @@ If you want all five early, pick **Ember Bomu** first. It lives on Mount Yuma, f
 
 Drag the ball toward a creature, then release to throw. When the travel countdown starts, choose **Stay here** to keep looking. Tap the weather icon to see which creatures are out now and which ones are due later.
 
+<details>
+<summary>See the party picker and the Workshop</summary>
+
+Choose a teammate on the right to preview what changes. In the Workshop, check the name on the left before evolving. That’s the creature you’ll keep.
+
+![Choosing a companion for the next battle](media/party-en.webp)
+
+![Evolving Terra Bomu in the Workshop](media/workshop-en.webp)
+
+</details>
+
 ## One wild catch, four deer
 
 - Catch a **Mossbell Fawn** in Fae Woods. At level 12, evolve it into Frosthorn Reindeer. Select your original fawn again and choose Wellspring Deer. Neither path costs any items.
