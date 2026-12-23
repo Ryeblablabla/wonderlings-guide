@@ -21,10 +21,18 @@ If you want all five early, pick **Ember Bomu** first. It lives on Mount Yuma, f
 
 Drag the ball toward a creature, then release to throw. When the travel countdown starts, choose **Stay here** to keep looking. Tap the weather icon to see which creatures are out now and which ones are due later.
 
+## One wild catch, four deer
+
+- Catch a **Mossbell Fawn** in Fae Woods. At level 12, evolve it into Frosthorn Reindeer. Select your original fawn again and choose Wellspring Deer. Neither path costs any items.
+- Train **Wellspring Deer** to level 32. Lotus Deer will join your Bestiary automatically. With four open party slots you can field all four together.
+- Doe-Eyed Fawn also shows level 12, but its path stays locked until you reach the Cloudcape Isles. You can build the party above before you get there.
+
+[Watch the 24-second run in English](media/four-deer-en.mp4)
+
 ## One catch, six Bestiary entries
 
 1. Clear Tidal Cliffs and head to **Boulder Range**. Watch the in-game clock. Look for a Primal Dragon Egg at dusk or at night.
-2. Raise the egg to **level 22**. Open **Workshop → Evolution** and select the egg.
+2. Raise the egg to **level 22**. Open **Workshop → Evolve** and select the egg.
 3. Take one path. Select the same egg again and try another. When you have all five dragons, you still have the egg. How many can fight together depends on how many party slots you’ve unlocked.
 
 ![The egg can evolve into Little Langlang, Goldscale Whelp, Frostscale Whelp, Flamescale Whelp and Stonescale Whelp.](media/five-paths-en.jpg)
@@ -34,6 +42,12 @@ Drag the ball toward a creature, then release to throw. When the travel countdow
 Check **Skywatch** for Sky Lantern Night on Wednesday and Sunday evenings, Beijing time. The event lasts three minutes. Choose **Watch with a companion** and tap the paw print on the red lantern to send a random wish. If a blue lantern floats in, tap its envelope to read someone else’s wish.
 
 [Watch both screens for 13 seconds](media/lantern-en.mp4) · We used two test saves to send a lantern from Fae Woods to Tidal Cliffs. The English captions translate the message in the game.
+
+## Missed a world boss?
+
+As of web version 0.17.367, **Raid Orders no longer send your team into battle**. After clearing King Isu’s Tomb, open **Raid Exchange → Raid Supplies** in the shop. Each order costs 2 million gold. You can buy up to five a day and keep any you don’t use.
+
+Orders apply to rounds that start after you buy them. When the boss falls or the timer runs out, an order pays out the participation reward if you dealt zero damage, even if you were offline. There’s no damage or ranking credit for this. Deal any damage yourself and you keep the order. You can fight a world boss without an order.
 
 ---
 
