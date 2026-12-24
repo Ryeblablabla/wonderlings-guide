@@ -54,6 +54,16 @@ Check **Skywatch** for Sky Lantern Night on Wednesday and Sunday evenings, Beiji
 
 [Watch both screens for 13 seconds](media/lantern-en.mp4) · We used two test saves to send a lantern from Fae Woods to Tidal Cliffs. The English captions translate the message in the game.
 
+## How many World Boss rounds do I need for Abu and Milk Frog?
+
+Clear **King Isu’s Tomb** first. You earn **150 Raid Marks** for dealing damage, even if the boss survives. We tried entering the same fight twice on a test save. Only the first entry that dealt damage paid out those 150 marks.
+
+Open **Shop → Raid Exchange**. Starting from zero and counting just that reward, you can get Abu in three rounds (450 marks) or Milk Frog in four (600). Seven separate rounds cover both.
+
+**Fixed times in UTC** · Every hour from 00:00 through 16:00, plus 18:00 and 20:00. There are also rounds at 11:30, 12:30 and 13:30. Check the in-game alert ten minutes before the start. Join early because the round ends as soon as the boss falls.
+
+[![Abu and Milk Frog with their Raid Mark prices](media/raid-marks-en.jpg)](https://i18n.koudaiclick.com/en.html?from=gh_raid25_en)
+
 ## Missed a world boss?
 
 As of web version 0.17.367, **Raid Orders no longer send your team into battle**. After clearing King Isu’s Tomb, open **Raid Exchange → Raid Supplies** in the shop. Each order costs 2 million gold. You can buy up to five a day and keep any you don’t use.
