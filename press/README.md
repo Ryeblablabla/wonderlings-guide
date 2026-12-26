@@ -36,6 +36,8 @@ Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and exp
 
 Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. Progress resets at launch. AI assisted with development, art and translation.
 
+[12 月 26 日更新 · 通天塔千层召唤实机 / Sky Tower update · Screenshots and clips](tower/README.md)
+
 ## 抓到豆丁龙，翻开相册
 
 | [新手基地投球](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-zh.jpg) | [图鉴里的合影](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-zh.jpg) |
