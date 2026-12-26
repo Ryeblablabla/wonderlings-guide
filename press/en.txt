@@ -1,5 +1,10 @@
 Wonderlings
 卷死得了工作室
-https://i18n.koudaiclick.com/
+https://i18n.koudaiclick.com/en.html?lang=en
 
-Catch a creature, evolve it, then put both forms in your party. Raise one Primal Dragon Egg to level 22 and follow all five paths. Even after you have five dragons, the egg can still fight. Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you are away. Free online beta. Progress resets at launch. AI assisted with code, art and translation.
+Creature collecting · Branching evolution · Offline progress
+Team building · Tower climbs · World bosses · Roguelite survival · Tower defense
+
+Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and explore four continents together. A single Mossbell Fawn from Fae Woods can lead to a party of four deer. Raise both branches of its family, take them up the tower or join other players in a world boss fight. The photo album in your Bestiary keeps a snapshot of where you met each companion.
+
+Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. Progress resets at launch. AI assisted with development, art and translation.

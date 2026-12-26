@@ -1,12 +1,21 @@
 # 精灵奇想物语 · 抓宠手册
 
-**[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[English game](https://i18n.koudaiclick.com/)　·　[English guide](EN.md)**　·　[媒体与上架素材](press/README.md)
+抓宠养成 · 图鉴收集 · 分支进化 · 离线挂机  <br>
+配队爬塔 · 世界首领 · 肉鸽生存 · 塔防
 
-在浏览器里拖球抓宠，关掉网页也能挂机一段时间。进化后原形还在，可以跟进化后的自己一起上场。
+**[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)**　·　[English guide](EN.md)　·　[媒体素材](press/README.md)
 
-**免费删档内测**，测试结束清档，正式开放从头玩。电脑、手机都能选「游客快速体验」。
+这是我在业余时间做的像素页游，灵感来自《口袋精灵2》和《PokeCatch》。
 
-[![实机动图，火波姆在巨石山脉遇到一颗元龙蛋。拖球瞄准、松手，球落地摇晃后捕获成功。](media/egg-throw.gif)](https://koudaiclick.com/?from=gh_fieldguide)
+我给图鉴加了本相册。以后哪怕抓了几百只，往前翻一翻，还能看见出发那天，你和那只小波姆站在一起的样子。
+
+**免费删档内测**，正式开放从头玩。电脑和手机都能选「游客快速体验」。
+
+| 新手基地，瞄准豆丁龙 | 图鉴 → 随身相册 → 初遇胶片 |
+| --- | --- |
+| [![火波姆在场，拖球瞄准豆丁龙](press/play/aim-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) | [![同一只豆丁龙和旅人在新手基地的合影](press/play/album-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) |
+
+点相册底下一排里的第一格，就能翻回[出发时的照片](press/play/starter-zh.jpg)。这组图用的是开发存档。
 
 ## 开局五选一，另外四只去哪抓？
 

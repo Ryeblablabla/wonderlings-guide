@@ -1,12 +1,21 @@
 # Wonderlings · A field guide to your first catches
 
-**[Play in English](https://i18n.koudaiclick.com/) · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide)** · [Press kit](press/README.md)
+Creature collecting · Branching evolution · Offline progress  <br>
+Team building · Tower climbs · World bosses · Roguelite survival · Tower defense
 
-Catch creatures in your browser and build a party that keeps exploring for a while after you close the tab. Evolution adds a teammate. You can put both forms in the same party.
+**[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
+
+I make Wonderlings in my spare time. Two browser games inspired it, 《口袋精灵2》 and PokeCatch.
+
+I tucked a photo album into the Bestiary. Even after you’ve caught hundreds of creatures, you can turn back to the day you set out with your little Bomu.
 
 **Free beta. Progress resets at launch.** Choose **Play as Guest** on your phone or computer.
 
-[![A Primal Dragon Egg appears in Boulder Range. A player aims, releases a ball and catches the egg.](media/egg-throw.gif)](https://i18n.koudaiclick.com/)
+| Aim at Beanling Drake | Bestiary → Photos → First meetings |
+| --- | --- |
+| [![Ember Bomu and Beanling Drake at the Training Grounds](press/play/aim-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) | [![A photo with Beanling Drake at the spot where we met](press/play/album-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) |
+
+Tap the first frame on the filmstrip for [a photo of your starter](press/play/starter-en.jpg). These screenshots come from a development save.
 
 ## Which starter should I pick?
 

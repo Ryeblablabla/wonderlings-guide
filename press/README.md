@@ -2,9 +2,14 @@
 
 [中文试玩](https://koudaiclick.com/)　·　[Play in English](https://i18n.koudaiclick.com/)　·　[抓宠手册](https://github.com/Ryeblablabla/wonderlings-guide)　·　[English guide](https://github.com/Ryeblablabla/wonderlings-guide/blob/main/EN.md)
 
-**拖球抓宠，进化前后能一起上场，关掉网页也能限时挂机。** 免费删档内测，测试结束清档，正式开放从头玩。
+抓宠养成 · 图鉴收集 · 分支进化 · 离线挂机 <br>
+配队爬塔 · 世界首领 · 肉鸽生存 · 塔防
 
-[![五只幼龙围着元龙蛋，精灵奇想物语游戏封面](brand/cover.jpg)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/cover.jpg)
+**免费删档内测，正式开放从头玩。** Free beta. Progress resets at launch.
+
+[English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English banner](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
+
+[![红皮手帐封面和金波姆](brand/journal.jpg)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg)
 
 ## 刊登资料
 
@@ -12,7 +17,8 @@
 
 | 版位 | 原图 |
 | --- | --- |
-| 推荐列表封面 | [元龙蛋与幼龙 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/cover.jpg) |
+| 推荐列表封面 | [红皮手帐 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg) |
+| 其他封面 | [元龙蛋与幼龙 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/cover.jpg) |
 | 横幅 | [白龙与旅人 · 1920 × 1080 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner.jpg) |
 | 方形图标 | [破壳手帐 · 1024 × 1024 PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/icon.png) |
 | 透明字标 | [暖金字标 · PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/logo.png) |
@@ -22,11 +28,21 @@
 
 [简体中文](zh-CN.txt)　·　[繁體中文](zh-Hant.txt)　·　[English](en.txt)
 
-开局选一只波姆，遇上喜欢的精灵，拖球瞄准，松手就扔。抓一颗元龙蛋练到22级，五条进化路线都能走，蛋和龙还能一起上场。电脑和手机浏览器都能玩，可游客开局，离线也能限时巡游。免费删档内测，测试结束清档，正式开放从头玩。开发和美术有 AI 辅助。
+《精灵奇想物语》是一款像素抓宠页游。开局选一只波姆，带它去四片大陆抓精灵、填图鉴。妖精森林里有只苔铃小鹿，顺着两条进化路线养下去，能凑出一整队鹿。你也可以带它们爬通天塔，跟全服一起打世界首领。图鉴里有本相册，记着你和每只精灵在哪里相遇。
 
-開局選一隻波姆，遇到喜歡的精靈，拖曳球瞄準，放開就能投球。抓一顆元龍蛋練到 22 級，五條進化路線都能走，蛋和龍還能一起上場。手機、電腦瀏覽器都能用訪客身分開玩，關掉網頁後也能限時掛機。免費刪檔測試中，正式開放時重新開始。開發與美術有 AI 輔助。
+Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and explore four continents together. A single Mossbell Fawn from Fae Woods can lead to a party of four deer. Raise both branches of its family, take them up the tower or join other players in a world boss fight. The photo album in your Bestiary keeps a snapshot of where you met each companion.
 
-Catch a creature, evolve it, then put both forms in your party. Raise one Primal Dragon Egg to level 22 and follow all five paths. Even after you have five dragons, the egg can still fight. Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you are away. Free online beta. Progress resets at launch. AI assisted with code, art and translation.
+电脑和手机浏览器都能以游客身份试玩，支持限时离线挂机。免费删档内测，正式开放从头玩。开发、美术及翻译有 AI 辅助。
+
+Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. Progress resets at launch. AI assisted with development, art and translation.
+
+## 抓到豆丁龙，翻开相册
+
+| [新手基地投球](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-zh.jpg) | [图鉴里的合影](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-zh.jpg) |
+| --- | --- |
+| ![拖球瞄准豆丁龙](play/aim-zh.jpg) | ![豆丁龙初遇胶片](play/album-zh.jpg) |
+
+[火波姆的初遇照片](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/starter-zh.jpg) · [Ember Bomu’s first photo](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/starter-en.jpg)
 
 ## 玩法图与实机
 
