@@ -36,6 +36,8 @@ Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and exp
 
 Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. Progress resets at launch. AI assisted with development, art and translation.
 
+[天灯夜 · 双屏实机和 1600 × 900 截图 / Sky Lantern Night](lantern/README.md)
+
 [12 月 26 日更新 · 通天塔千层召唤实机 / Sky Tower update · Screenshots and clips](tower/README.md)
 
 ## 抓到豆丁龙，翻开相册
