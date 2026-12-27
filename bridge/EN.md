@@ -1,0 +1,60 @@
+# How to recruit Bellstreak with a level 1 starter
+
+My Gold Bomu stayed at level 1 for the whole run. I borrowed Bellstreak for stage 16, put it in a support slot and won. That’s when Bellstreak joined my collection.
+
+[Play Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en&page=activities&section=voyage-thunder) · [中文攻略](README.md) · [Back to the field guide](../EN.md)
+
+Choose a starter and begin your journey. Open **Events → Challenges → Thunder Bridge**. Tap a party slot to pick a free loaner. The roster changes from one fight to the next.
+
+| Stage 16 · Recruit Bellstreak | Stage 24 · Unlock its shiny form |
+| --- | --- |
+| ![Bellstreak joins after Chime Chase](partner.png) | ![Shiny Bellstreak after Storm Crossing](shiny.png) |
+
+## How the bridge works
+
+Each tap moves one column down a space. **Every third tap, lightning hits the gold line.** A red lantern can pass through that line between strikes. Just get it out of the way before the third tap. Blue ice takes one hit, violet ice takes two.
+
+On stage 8 the gold line moves too. Tap the preview in the upper left. The blue outlines show where the next bolt will hit.
+
+| Pick Thunder Bridge | Stage 8 · Look one bolt ahead |
+| --- | --- |
+| ![Thunder Bridge on the Challenges screen](start.png) | ![The gold line and the next strike in blue](ice.png) |
+
+## Stuck at Ice Watch?
+
+Tap the leftmost slot and put **Snowfeather Phoenix** in the lead. Borrow Frostspine Skink and Sparktail Chimes for the other two slots. The Phoenix’s special makes the boss vulnerable. This party took 14.3 seconds to clear the 16-second fight.
+
+Both supports show zero direct damage on the results screen. When a support boosts the Phoenix’s attack, that extra damage goes on the Phoenix’s line.
+
+| Three loaners | The damage breakdown |
+| --- | --- |
+| ![Phoenix fighting the first guard](battle.png) | ![The Phoenix dealt 2.64M and won two Starlight Crystals](result.png) |
+
+## Three teams to try
+
+I used **Tap mode** for these runs. The game handles the tapping. Both your own partners and loaners fight at level 100 with 50 Rebirths and 1,000 base attack. **Bring Bellstreak for stages 16 and 24.** A support slot works.
+
+| Stage | Lead | Support | Star Soul | Seconds |
+|:--|:--|:--|:--|--:|
+| 4 | **Snowfeather Phoenix** | Frostspine Skink · Sparktail Chimes | — | 14.3 |
+| 16 | **Polar Bear King** | Bellstreak · Frostshell Bear · Thunderpearl Mouse | Year’s End | 17.2 |
+| 24 | **Three-Chime Snowbeast** | Frostshell Bear · Bellstreak · Thunderpearl Mouse · Thunderfinch | Twin Seals | 29.5 |
+
+<details>
+<summary>Show the other five teams</summary>
+
+| Stage | Lead | Support | Star Soul | Seconds |
+|:--|:--|:--|:--|--:|
+| 7 | **Han Jiangxue, Hidden Immortal** | Polar Bear King · Frostshell Bear | Trefoil | 12.7 |
+| 9 | **Snowpine Reindeer** | Frostshell Bear · Silverwing Pegasus | Fourfold | 18.3 |
+| 12 | **Gloamgear Zero** | Sprey · Thunderfinch · Thunderpearl Mouse | Tempo | 19.1 |
+| 19 | **Abu the Holy Dragon** | Starfrost Cat · Asha of the Blue Lantern · Bellstreak | Snowmelt | 18.3 |
+| 21 | **Snowpine Reindeer** | Frostspine Skink · Aurora Emperor Penguin · Thunderfinch · Icebreaker Orca | Fourfold | 22.6 |
+
+</details>
+
+These times are for unaided runs. To make a fight easier, solve the optional puzzle first. It cuts each wave’s HP by 15%. You can go back later, turn off the aid and clear each of the eight fights for a gold ticket. Loaners count.
+
+**The first run ends at 16:00 UTC on December 31, 2026.** Clearing stage 16 keeps chapter four open on that save. If you miss the window, you can still play the first four stages and wait for the next free rotation. Wonderlings is in free beta. Progress, including challenge unlocks, resets at launch.
+
+Tested on a fresh development save using the v0.18.96 rules. Screenshots show the Chinese interface. The game is also playable in English. We used AI tools for parts of the code, art and this guide.
