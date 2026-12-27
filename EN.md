@@ -17,6 +17,8 @@ I tucked a photo album into the Bestiary. Even after you’ve caught hundreds of
 
 Tap the first frame on the filmstrip for [a photo of your starter](press/play/starter-en.jpg). These screenshots come from a development save.
 
+**[How did Honeybud gain 17 more levels with 106 fewer wins?](lead/EN.md)** Two parties started with the same creatures in Fae Woods.
+
 **[Where should I leave my party for eight hours?](overnight/EN.md)** The same party earned 259,161 gold in Fae Woods or filled 31 new Bestiary entries in Boulder Range. The guide includes all four reward screens.
 
 ## Which starter should I pick?
