@@ -7,6 +7,8 @@
 
 **免费删档内测，正式开放从头玩。** Free beta. Progress resets at launch.
 
+[月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
+
 [English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English banner](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
 
 [![红皮手帐封面和金波姆](brand/journal.jpg)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg)
