@@ -37,4 +37,4 @@ The Training Grounds gave us no new wild species. We still picked up ten evoluti
 
 One run per area, December 26, 2026. Each local v0.18.34 test save used the same eight-hour window. All four crystal totals include 1,500 from three meteor showers. Your starting collection, the weather and your team will affect what you find.
 
-Play as a guest in a desktop or mobile browser. **Free beta. Progress resets at launch.** Game and field guide by 卷死得了工作室. AI assisted with development, art and localization.
+Play as a guest in a desktop or mobile browser. **Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** Game and field guide by 卷死得了工作室. AI assisted with development, art and localization.

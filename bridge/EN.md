@@ -55,6 +55,8 @@ I used **Tap mode** for these runs. The game handles the tapping. Both your own 
 
 These times are for unaided runs. To make a fight easier, solve the optional puzzle first. It cuts each wave’s HP by 15%. You can go back later, turn off the aid and clear each of the eight fights for a gold ticket. Loaners count.
 
-**The first run ends at 16:00 UTC on December 31, 2026.** Clearing stage 16 keeps chapter four open on that save. If you miss the window, you can still play the first four stages and wait for the next free rotation. Wonderlings is in free beta. Progress, including challenge unlocks, resets at launch.
+**The first run ends at 16:00 UTC on December 31, 2026.** Clearing stage 16 keeps chapter four open on that save. If you miss the window, you can still play the first four stages and wait for the next free rotation.
+
+Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. A fresh character starts the challenges from the beginning.
 
 Tested on a fresh development save using the v0.18.96 rules. Screenshots show the Chinese interface. The game is also playable in English. We used AI tools for parts of the code, art and this guide.

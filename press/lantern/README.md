@@ -27,4 +27,4 @@ During Sky Lantern Night, tap a red lantern to send one randomly chosen wish. So
 
 Screenshots and gameplay clips are available for editorial coverage of Wonderlings. Please credit 卷死得了工作室. Captured with local development saves. The game and promotional materials use AI assistance for development, art, localization and writing.
 
-**Free beta. Progress resets at launch.** 免费删档内测，正式开放从头玩。图片和视频可供本作新闻报道与收录展示使用，署名卷死得了工作室。画面来自开发存档。开发、美术、翻译及宣传文字有 AI 辅助。
+**Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** 免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。图片和视频可供本作新闻报道与收录展示使用，署名卷死得了工作室。画面来自开发存档。开发、美术、翻译及宣传文字有 AI 辅助。

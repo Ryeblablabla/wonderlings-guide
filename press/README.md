@@ -5,7 +5,7 @@
 抓宠养成 · 图鉴收集 · 分支进化 · 离线挂机 <br>
 配队爬塔 · 世界首领 · 肉鸽生存 · 塔防
 
-**免费删档内测，正式开放从头玩。** Free beta. Progress resets at launch.
+**免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。** Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.
 
 [月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
 
@@ -34,9 +34,9 @@
 
 Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and explore four continents together. A single Mossbell Fawn from Fae Woods can lead to a party of four deer. Raise both branches of its family, take them up the tower or join other players in a world boss fight. The photo album in your Bestiary keeps a snapshot of where you met each companion.
 
-电脑和手机浏览器都能以游客身份试玩，支持限时离线挂机。免费删档内测，正式开放从头玩。开发、美术及翻译有 AI 辅助。
+电脑和手机浏览器都能以游客身份试玩，支持限时离线挂机。免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。开发、美术及翻译有 AI 辅助。
 
-Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. Progress resets at launch. AI assisted with development, art and translation.
+Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. AI assisted with development, art and translation.
 
 [天灯夜 · 双屏实机和 1600 × 900 截图 / Sky Lantern Night](lantern/README.md)
 

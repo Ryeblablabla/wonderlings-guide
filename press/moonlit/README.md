@@ -18,8 +18,8 @@ The Moonlit Market travels from map to map. If Dune Jackal sells you a counterfe
 
 Each buyer has their own stock, but the whole server shares one merchant. The next player can see the bandages you left him with, even if his cart has moved on. Only buyers who got a fake can fight him, once per shipment for up to 30 seconds. Each cart carries three bundles. If he flees, participants can pick up one each while supplies last.
 
-**Free public browser beta. Progress resets at launch.** Desktop and mobile, Simplified Chinese and English. Development build footage, edited for time. The price shown is from this run. The merchant's prices vary. Game development, art, localization and editing are AI-assisted.
+**Free public browser beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** Desktop and mobile, Simplified Chinese and English. Development build footage, edited for time. The price shown is from this run. The merchant's prices vary. Game development, art, localization and editing are AI-assisted.
 
-**免费删档内测，正式开放从头玩。** 支持手机和电脑浏览器。2026 年 12 月 27 日上线的 v0.18.87 加入野外算账。片段取自开发存档，省略部分战斗时间，游戏音效重新对齐。画面中的价格来自这次实测。开发、美术、翻译和剪辑有 AI 辅助。
+**免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。** 支持手机和电脑浏览器。2026 年 12 月 27 日上线的 v0.18.87 加入野外算账。片段取自开发存档，省略部分战斗时间，游戏音效重新对齐。画面中的价格来自这次实测。开发、美术、翻译和剪辑有 AI 辅助。
 
 [卷死得了工作室 · 更多公开素材 / Press kit](../README.md)

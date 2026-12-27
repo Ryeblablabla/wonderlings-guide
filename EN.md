@@ -9,7 +9,7 @@ I make Wonderlings in my spare time. Two browser games inspired it, 《口袋精
 
 I tucked a photo album into the Bestiary. Even after you’ve caught hundreds of creatures, you can turn back to the day you set out with your little Bomu.
 
-**Free beta. Progress resets at launch.** Choose **Play as Guest** on your phone or computer.
+**Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** Choose **Play as Guest** on your phone or computer.
 
 | Aim at Beanling Drake | Bestiary → Photos → First meetings |
 | --- | --- |
