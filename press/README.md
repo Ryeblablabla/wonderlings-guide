@@ -7,6 +7,8 @@
 
 **免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。** Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.
 
+[引雷过桥 · 五张实机图与繁中介绍 / Thunder Bridge screenshots](thunder/README.md)
+
 [月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
 
 [English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English banner](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
