@@ -11,7 +11,7 @@
 
 [月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
 
-[English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English banner](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
+[English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English desktop screenshot](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
 
 [![红皮手帐封面和金波姆](brand/journal.jpg)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg)
 
@@ -26,7 +26,7 @@
 | 横幅 | [白龙与旅人 · 1920 × 1080 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner.jpg) |
 | 方形图标 | [破壳手帐 · 1024 × 1024 PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/icon.png) |
 | 透明字标 | [暖金字标 · PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/logo.png) |
-| English banner | [Wonderlings · 1280 × 640 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg) |
+| English gameplay | [Catching a Mossbell Fawn · 1280 × 720 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg) |
 
 ## 游戏简介
 
