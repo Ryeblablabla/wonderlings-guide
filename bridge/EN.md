@@ -20,6 +20,24 @@ On stage 8 the gold line moves too. Tap the preview in the upper left. The blue 
 | --- | --- |
 | ![Thunder Bridge on the Challenges screen](start.png) | ![The gold line and the next strike in blue](ice.png) |
 
+## Gate 2 · Save the Lanterns
+
+If a lantern goes out, tap **Undo** in the bottom right. It still works when the button beside it changes to **Try again**. That takes you back one move, so you can shift the lantern off the line before the bolt lands.
+
+<details>
+<summary>Show both six-tap solutions for Gate 2 (spoilers)</summary>
+
+On a fresh board, find the **red lantern on the gold line**. Left, middle and right refer to the three arrows below the grid.
+
+| Lantern starts on | First three taps | Next three taps |
+| --- | --- | --- |
+| Left | Left, right, right | Left, middle, right |
+| Right | Right, left, left | Left, middle, right |
+
+[After the first strike](../press/thunder/01-ice.jpg), all three lanterns are at the bottom. Each column has one block of blue ice left at the top. Move each column once to bring all three blocks onto the gold line.
+
+</details>
+
 ## Stuck at Ice Watch?
 
 Tap the leftmost slot and put **Snowfeather Phoenix** in the lead. Borrow Frostspine Skink and Sparktail Chimes for the other two slots. The Phoenix’s special makes the boss vulnerable. This party took 14.3 seconds to clear the 16-second fight.
