@@ -2,7 +2,7 @@
 
 My Gold Bomu stayed at level 1 for the whole run. I borrowed Bellstreak for stage 16, put it in a support slot and won. That’s when Bellstreak joined my collection.
 
-[Play Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en&page=activities&section=voyage-thunder) · [中文攻略](README.md) · [Back to the field guide](../EN.md)
+[Play Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en) · [中文攻略](README.md) · [Back to the field guide](../EN.md)
 
 Choose a starter and begin your journey. Open **Events → Challenges → Thunder Bridge**. Tap a party slot to pick a free loaner. The roster changes from one fight to the next.
 

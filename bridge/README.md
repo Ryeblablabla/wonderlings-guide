@@ -2,7 +2,7 @@
 
 能。开局那只金波姆一直是 1 级。打到第 16 关，我把还没收录的飞铃客借来当助战。赢了这场，它就进图鉴了。
 
-[打开《精灵奇想物语》](https://koudaiclick.com/?from=gh_thunder28&page=activities&section=voyage-thunder)　·　[English](EN.md)　·　[回到抓宠手册](../README.md)
+[打开《精灵奇想物语》](https://koudaiclick.com/?from=gh_thunder28)　·　[English](EN.md)　·　[回到抓宠手册](../README.md)
 
 先选好初始精灵，开始旅程，再点 **活动 → 精灵挑战 → 引雷过桥**。能借的伙伴每关都不一样。点队伍里的格子，就能从本关名册里挑，借将免费。
 
