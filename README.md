@@ -1,27 +1,22 @@
 # 精灵奇想物语 · 抓宠手册
 
-抓宠养成 · 图鉴收集 · 分支进化 · 离线挂机  <br>
-配队爬塔 · 世界首领 · 肉鸽生存 · 塔防
+**像素抓宠 · 分支进化 · 配队爬塔 · 离线挂机**
 
 **[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)**　·　[English guide](EN.md)　·　[媒体素材](press/README.md)
 
-这是我在业余时间做的像素页游，灵感来自《口袋精灵2》和《PokeCatch》。
+这是我业余做的放置页游，灵感来自《口袋精灵2》和《PokeCatch》。图鉴里有 700 多种精灵。**每攒满 25 点收藏分，全队攻击就加 2%。** 普通和闪光分开计分，进化前后还能一起上场。
 
-我给图鉴加了本相册。以后哪怕抓了几百只，往前翻一翻，还能看见出发那天，你和那只小波姆站在一起的样子。
+在野外选好地图，关掉网页也能继续抓宠、练级，离线收益有时限。手机、电脑都能点「直接试玩」。
 
-**免费内测。** 公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。电脑和手机都能点「直接试玩」。
+**免费内测。** 公测时可留档单人玩，或转生重开参加多人玩法和排名。
 
-| 新手基地，瞄准豆丁龙 | 图鉴 → 随身相册 → 初遇胶片 |
+| 手动瞄准，松手扔球 | 离线回来，看看抓到了谁 |
 | --- | --- |
-| [![火波姆在场，拖球瞄准豆丁龙](press/play/aim-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) | [![同一只豆丁龙和旅人在新手基地的合影](press/play/album-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) |
+| [![野外投球](press/play/aim-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) | [![巨石山脉的离线结算](overnight/mountains-zh.png)](overnight/README.md) |
 
-点相册底下一排里的第一格，就能翻回[出发时的照片](press/play/starter-zh.jpg)。这组图用的是开发存档。
+上图来自两个开发存档。右图这趟离线 8 小时，抓到 14 只新伙伴。[同一队伍换四张地图，看看收益差多少](overnight/README.md#看游戏里的结算)。
 
-**[只有一只 1 级金波姆，能拿飞铃客吗？](bridge/README.md)** 第 4 关可以借雪羽凤凰。文里放了实战队伍和两场收录画面。
-
-**[蜜芽蜂挂了 8 小时，换个位置差了 17 级](lead/README.md)**。蜜芽蜂带队反而少赢了 106 场。
-
-**[下线 8 小时，队伍停哪张图？](overnight/README.md)** 同一队金波姆和豆丁龙，留在森林赚了 259,161 金币，停在山脉开了 31 格图鉴。[看结算原图](overnight/README.md#看游戏里的结算)
+[通天塔实机](press/tower/README.md)　·　[换主战对练级的影响](lead/README.md)　·　[借将挑战](bridge/README.md)　·　[初遇合影](press/play/album-zh.jpg)　·　[初宠照片](press/play/starter-zh.jpg)
 
 ## 开局五选一，另外四只去哪抓？
 

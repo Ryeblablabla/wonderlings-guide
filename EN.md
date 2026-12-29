@@ -1,27 +1,22 @@
 # Wonderlings · A field guide to your first catches
 
-Creature collecting · Branching evolution · Offline progress  <br>
-Team building · Tower climbs · World bosses · Roguelite survival · Tower defense
+**Creature collecting · Branching evolution · Tower climbs · Offline progress**
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
 
-I make Wonderlings in my spare time. Two browser games inspired it, 《口袋精灵2》 and PokeCatch.
+I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with over 700 creatures to collect. **Your party gains 2% attack for every 25 Collection Points.** Shiny forms count separately, and a creature can fight alongside its own evolution.
 
-I tucked a photo album into the Bestiary. Even after you’ve caught hundreds of creatures, you can turn back to the day you set out with your little Bomu.
+Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
-**Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** Choose **Play as Guest** on your phone or computer.
+**Free beta.** At launch, keep your save for solo play or start fresh for multiplayer and leaderboards.
 
-| Aim at Beanling Drake | Bestiary → Photos → First meetings |
+| Aim and release to throw | See who joined while you were away |
 | --- | --- |
-| [![Ember Bomu and Beanling Drake at the Training Grounds](press/play/aim-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) | [![A photo with Beanling Drake at the spot where we met](press/play/album-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) |
+| [![A throw at the Training Grounds](press/play/aim-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) | [![Offline rewards from Boulder Range](overnight/mountains-en.png)](overnight/EN.md) |
 
-Tap the first frame on the filmstrip for [a photo of your starter](press/play/starter-en.jpg). These screenshots come from a development save.
+These screenshots come from two development saves. In the run on the right, eight hours at Boulder Range brought in 14 new companions. [Compare the same party across four areas](overnight/EN.md).
 
-**[Can you recruit Bellstreak with a level 1 starter?](bridge/EN.md)** Borrow a Phoenix at Ice Watch. See the teams that earned Bellstreak and its shiny form.
-
-**[How did Honeybud gain 17 more levels with 106 fewer wins?](lead/EN.md)** Two parties started with the same creatures in Fae Woods.
-
-**[Where should I leave my party for eight hours?](overnight/EN.md)** The same party earned 259,161 gold in Fae Woods or filled 31 new Bestiary entries in Boulder Range. The guide includes all four reward screens.
+[Sky Tower footage](press/tower/README.md) · [Choosing a lead](lead/EN.md) · [Borrowing a team](bridge/EN.md) · [First catch photo](press/play/album-en.jpg) · [Starter photo](press/play/starter-en.jpg)
 
 ## Which starter should I pick?
 

@@ -1,17 +1,22 @@
 # 精灵奇想物语 · Wonderlings
 
-[中文试玩](https://koudaiclick.com/)　·　[Play in English](https://i18n.koudaiclick.com/)　·　[抓宠手册](https://github.com/Ryeblablabla/wonderlings-guide)　·　[English guide](https://github.com/Ryeblablabla/wonderlings-guide/blob/main/EN.md)
+**[中文试玩](https://koudaiclick.com/?from=gh_press30cn)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press30en)**　·　[中文手册](../README.md)　·　[English guide](../EN.md)
 
-抓宠养成 · 图鉴收集 · 分支进化 · 离线挂机 <br>
-配队爬塔 · 世界首领 · 肉鸽生存 · 塔防
+**像素抓宠放置页游 · 收集 700 多种精灵 · 离线挂机**<br>
+**Browser idle RPG · 700+ creatures to collect · Offline progress**
 
-**免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。** Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.
+每种精灵首次收录能拿收藏分，第一次抓到它的闪光形态还能再拿一份。每攒满 25 分，全队攻击就加 2%。进化前后还能同队。
 
-[引雷过桥 · 五张实机图与繁中介绍 / Thunder Bridge screenshots](thunder/README.md)
+Each new species earns Collection Points. Catch its shiny form to score again. Your whole party gains 2% attack for every 25 points. A creature can fight alongside its own evolution.
 
-[月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
+[简体中文简介](zh-CN.txt)　·　[繁體中文簡介](zh-Hant.txt)　·　[English press copy](en.txt)
 
-[English press copy](en.txt) · [Gameplay in English](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg) · [Photo album](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-en.jpg) · [English desktop screenshot](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg)
+[通天塔实机 · 中文 MP4](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/tower/summon-zh.mp4)　·　[Sky Tower gameplay · English MP4](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/tower/summon-en.mp4)　·　[English screenshot](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg)
+
+**免费内测。** 公测后可留档单人玩，或转生重开参与多人和排名。<br>
+**Free beta.** At launch, keep your save for solo play or start fresh for multiplayer and leaderboards.
+
+开发、美术和翻译有 AI 辅助。AI assisted with development, art and translation.
 
 [![红皮手帐封面和金波姆](brand/journal.jpg)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg)
 
@@ -22,29 +27,23 @@
 | 版位 | 原图 |
 | --- | --- |
 | 推荐列表封面 | [红皮手帐 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/journal.jpg) |
-| 其他封面 | [元龙蛋与幼龙 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/cover.jpg) |
+| 进化专题封面 | [进化分支 · 1600 × 1092 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/cover.jpg) |
 | 横幅 | [白龙与旅人 · 1920 × 1080 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner.jpg) |
 | 方形图标 | [破壳手帐 · 1024 × 1024 PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/icon.png) |
 | 透明字标 | [暖金字标 · PNG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/logo.png) |
-| English gameplay | [Catching a Mossbell Fawn · 1280 × 720 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg) |
+| English gameplay | [Wild encounter · 1280 × 720 JPG](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner-en.jpg) |
 
-## 游戏简介
+## 玩法图与下载
 
-[简体中文](zh-CN.txt)　·　[繁體中文](zh-Hant.txt)　·　[English](en.txt)
+[引雷过桥 · 五张实机图与繁中介绍 / Thunder Bridge screenshots](thunder/README.md)
 
-《精灵奇想物语》是一款像素抓宠页游。开局选一只波姆，带它去四片大陆抓精灵、填图鉴。妖精森林里有只苔铃小鹿，顺着两条进化路线养下去，能凑出一整队鹿。你也可以带它们爬通天塔，跟全服一起打世界首领。图鉴里有本相册，记着你和每只精灵在哪里相遇。
-
-Wonderlings is a pixel art RPG you can play in your browser. Pick a Bomu and explore four continents together. A single Mossbell Fawn from Fae Woods can lead to a party of four deer. Raise both branches of its family, take them up the tower or join other players in a world boss fight. The photo album in your Bestiary keeps a snapshot of where you met each companion.
-
-电脑和手机浏览器都能以游客身份试玩，支持限时离线挂机。免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。开发、美术及翻译有 AI 辅助。
-
-Play as a guest on desktop or mobile. Your party keeps exploring for a limited time while you’re away. Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. AI assisted with development, art and translation.
+[月下黑商 · 12 秒实机和三张原图 / Moonlit Market gameplay](moonlit/README.md)
 
 [天灯夜 · 双屏实机和 1600 × 900 截图 / Sky Lantern Night](lantern/README.md)
 
 [12 月 26 日更新 · 通天塔千层召唤实机 / Sky Tower update · Screenshots and clips](tower/README.md)
 
-## 抓到豆丁龙，翻开相册
+## 投球与相册
 
 | [新手基地投球](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-zh.jpg) | [图鉴里的合影](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/album-zh.jpg) |
 | --- | --- |
@@ -52,9 +51,9 @@ Play as a guest on desktop or mobile. Your party keeps exploring for a limited t
 
 [火波姆的初遇照片](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/starter-zh.jpg) · [Ember Bomu’s first photo](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/starter-en.jpg)
 
-## 玩法图与实机
+## 抓宠、离线结算与配队
 
-| [投球抓宠](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/01-throw.jpg) | [一颗蛋，五条龙](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/02-dragon.jpg) |
+| [投球抓宠](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/01-throw.jpg) | [分支进化图](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/02-dragon.jpg) |
 | --- | --- |
 | ![瞄准和出手](play/01-throw.jpg) | ![五条龙的分支](play/02-dragon.jpg) |
 | [电脑画中画（需浏览器支持）](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/03-corner.jpg) | [离线巡游实测，单次收益因队伍不同而异](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/04-offline.jpg) |
