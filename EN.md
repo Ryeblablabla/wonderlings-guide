@@ -12,7 +12,9 @@ Pick a spot in the wild before closing the tab. Your party keeps catching creatu
 
 At **12:00 UTC on December 31**, use the usual Play button and your existing account to start a new journey. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
 
-You start with five team slots. Some companions use two slots. Pair up the right companions to unlock a sixth. The new tower has 500 floors. See the [team examples for Floors 50, 100, 150 and 500](field-guide-public.en.md). [中文公测手册](field-guide-public.md)
+[Browse the Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en&from=gh_album26_en) · [Try out a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en&from=gh_album26_en#squad)
+
+You start with five team slots. Some companions use two slots. Pair up the right companions to unlock a sixth. Your first clear of Floor 500 saves a team photo. Continue to Floor 501 and keep climbing as far as you can. See the [team examples for Floors 50, 100, 150 and 500](field-guide-public.en.md). [中文公测手册](field-guide-public.md)
 
 The videos below show the closed beta. See the new guide and in-game Bestiary for current rules.
 

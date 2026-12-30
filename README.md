@@ -12,7 +12,9 @@
 
 **北京时间 12 月 31 日 20:00**，在原来的首页点「进入游戏」，用同一个账号开始新旅程。两边的存档分开保存。想看老伙伴或安吉寄来的内测手帐，随时可以[回到原世界](https://koudaiclick.com/?world=legacy&from=gh_fieldguide)。
 
-新阵容从五格起步，部分伙伴占两格，凑齐扩编搭档可上第六格。通天塔共 500 层。卡在镇界战时，先看[第 50、100、150 和 500 层的打法](field-guide-public.md)。[English guide](field-guide-public.en.md)
+[查公测图鉴](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh&from=gh_fieldguide)　·　[试配队伍](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh&from=gh_fieldguide#squad)
+
+新阵容从五格起步，部分伙伴占两格，凑齐扩编搭档可上第六格。通天塔首次通过第 500 层会留下队伍合影，下一层就从 501 层接着打，之后可以一直往上走。卡在镇界战时，先看[第 50、100、150 和 500 层的打法](field-guide-public.md)。[English guide](field-guide-public.en.md)
 
 下面的实机录像来自内测，公测数值以新版手册和游戏内图鉴为准。
 

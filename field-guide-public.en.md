@@ -1,6 +1,6 @@
 # Wonderlings · Starting in the new world
 
-**Version 1.0.0 opens on December 31 at 12:00 UTC (20:00 Beijing time).** Use the usual Play button. The following links and rules apply to the new world when it opens.
+**Version 1.0.0 opens on December 31 at 12:00 UTC (20:00 Beijing time).** Use the usual Play button. You can already browse the Bestiary and try out teams. Copy a team code now and import it in-game after launch.
 
 [New world](https://koudaiclick.com/public/en.html?lang=en) · [Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en) · [Build a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en#squad) · [中文](field-guide-public.md)
 
@@ -23,7 +23,9 @@ Open Angie’s letter in the original world's camp mailbox to read your beta jou
 
 ## Stuck in the Sky Tower?
 
-The public world’s tower ends at Floor 500. A boss guards every tenth floor, with a major encounter every fifty floors.
+Every tenth floor has a gate and every fiftieth a Realm Gate. When you first clear Floor 500, the game saves a team photo and takes you straight to Floor 501. You can keep climbing indefinitely. If you leave, resume on the first uncleared floor.
+
+From Floor 501, earn one Tower Token per new clear. Add 10 tokens at a gate or 70 at a Realm Gate. Replaying a cleared gate is a single fight with no extra rewards or changes to your record.
 
 | Floor | A team to try | What activates the bonus |
 | --- | --- | --- |
@@ -36,7 +38,7 @@ The public world’s tower ends at Floor 500. A boss guards every tenth floor, w
 
 ## Getting your first golden hammer
 
-While the event is open, check the golden egg stand under Events. Defeat 100 opponents in the wild or in dungeons for your first hammer and another 200 for your second, for a total of 300. Offline wild victories count. World raids, the Sky Tower, the Jackal chase and practice battles do not. The cost of each hammer doubles up to 120,000 victories per hammer.
+After launch, visit the golden egg stand under Events. The event ends at **16:00 UTC on January 13, 2027** (midnight on January 14 in Beijing). Defeat 100 opponents in the wild or in dungeons for your first hammer and another 200 for your second, for a total of 300. Offline wild victories count. World raids, the Sky Tower, the Jackal chase and practice battles do not. The cost of each hammer doubles up to 120,000 victories per hammer.
 
 You can earn 30 hammers and smash one egg per round. You’ll have all four regular companions by smash 20. Each of Professor Wang and Croco Tycoon can appear as a Shiny starting the round after you collect its regular form. Check the countdown. Unspent hammers expire without compensation.
 
