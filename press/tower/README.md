@@ -1,6 +1,10 @@
 # Wonderlings · Sky Tower, floor 1,000
 
-**[Play the English beta](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_tower26_en) · [中文试玩](https://koudaiclick.com/?from=gh_tower26_zh) · [Press kit / 媒体素材](../README.md)**
+**[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_tower26_en) · [中文试玩](https://koudaiclick.com/?from=gh_tower26_zh) · [Press kit / 媒体素材](../README.md)**
+
+> **Closed-beta footage · 内测实录**  
+> The public tower has 500 floors. Clear Floor 250 and complete all three resonance sets to summon Astra. [Current guide](../../field-guide-public.en.md)  
+> 公测通天塔共 500 层。通过第 250 层并凑齐三组共鸣即可召唤阿斯特拉。[查看公测条件](../../field-guide-public.md)
 
 ## Goldquack counts as the Sun
 

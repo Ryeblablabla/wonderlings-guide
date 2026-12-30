@@ -4,11 +4,17 @@
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
 
-I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with over 700 creatures to collect. **Your party gains 2% attack for every 25 Collection Points.** Shiny forms count separately, and a creature can fight alongside its own evolution.
+I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with 829 entries in the 1.0.0 Bestiary. Shiny forms count separately, and a creature can fight alongside its own evolution.
 
 Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
-**Free beta.** At launch, keep your save for solo play or start fresh for multiplayer and leaderboards.
+## [1.0.0 guide to the new world](field-guide-public.en.md)
+
+At **12:00 UTC on December 31**, use the usual Play button and your existing account to start a new journey. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
+
+You start with five team slots. Some companions use two slots. Pair up the right companions to unlock a sixth. The new tower has 500 floors. See the [team examples for Floors 50, 100, 150 and 500](field-guide-public.en.md). [中文公测手册](field-guide-public.md)
+
+The videos below show the closed beta. See the new guide and in-game Bestiary for current rules.
 
 | Aim and release to throw | See who joined while you were away |
 | --- | --- |
@@ -70,7 +76,7 @@ Clear **King Isu’s Tomb** first. You earn **150 Raid Marks** for dealing damag
 
 Open **Shop → Raid Exchange**. Starting from zero and counting just that reward, you can get Abu in three rounds (450 marks) or Milk Frog in four (600). Seven separate rounds cover both.
 
-**Fixed times in UTC** · Every hour from 00:00 through 16:00, plus 18:00 and 20:00. There are also rounds at 11:30, 12:30 and 13:30. Check the in-game alert ten minutes before the start. Join early because the round ends as soon as the boss falls.
+**Public world times in UTC** · Every hour from 00:00 through 16:00, plus 18:00 and 20:00. There are also rounds at 11:30, 12:30 and 13:30. One extra round starts between 00:00 and 06:00 and another between 06:00 and 11:00. Check the in-game alert ten minutes before the start. Join early because the round ends as soon as the boss falls.
 
 [![Abu and Milk Frog with their Raid Mark prices](media/raid-marks-en.jpg)](https://i18n.koudaiclick.com/en.html?from=gh_raid25_en)
 
