@@ -1,24 +1,14 @@
-# How to recruit Bellstreak with a level 1 starter
+# Thunder Bridge · Stage 2 solutions and eight boss teams
 
-My Gold Bomu stayed at level 1 for the whole run. I borrowed Bellstreak for stage 16, put it in a support slot and won. That’s when Bellstreak joined my collection.
+**[Play Thunder Bridge · Free beta](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en&page=activities&section=voyage-thunder)** · [中文攻略](README.md) · [Field guide](../EN.md)
 
-[Play Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en) · [中文攻略](README.md) · [Back to the field guide](../EN.md)
+Wonderlings is a pixel art idle RPG about catching creatures. On Thunder Bridge, lightning strikes every third tap. Line up the ice and keep the red lanterns clear. You can borrow an entire team for the boss fights, even if your starter is still level 1.
 
-Choose a starter and begin your journey. Open **Events → Challenges → Thunder Bridge**. Tap a party slot to pick a free loaner. The roster changes from one fight to the next.
+New here? Select **Play as Guest**, pick a name and choose a starter. The challenge opens next. If you have a guest save, use the same browser. You can also open **Events → Challenges → Thunder Bridge** in the game.
 
-| Stage 16 · Recruit Bellstreak | Stage 24 · Unlock its shiny form |
-| --- | --- |
-| ![Bellstreak joins after Chime Chase](partner.png) | ![Shiny Bellstreak after Storm Crossing](shiny.png) |
+[Stage 2 · Lanterns](#lanterns) · [Stage 4 · Ice Watch](#ice-guard) · [All eight boss teams](#teams)
 
-## How the bridge works
-
-Each tap moves one column down a space. **Every third tap, lightning hits the gold line.** A red lantern can pass through that line between strikes. Just get it out of the way before the third tap. Blue ice takes one hit, violet ice takes two.
-
-On stage 8 the gold line moves too. Tap the preview in the upper left. The blue outlines show where the next bolt will hit.
-
-| Pick Thunder Bridge | Stage 8 · Look one bolt ahead |
-| --- | --- |
-| ![Thunder Bridge on the Challenges screen](start.png) | ![The gold line and the next strike in blue](ice.png) |
+<a name="lanterns"></a>
 
 ## Gate 2 · Save the Lanterns
 
@@ -38,7 +28,19 @@ On a fresh board, find the **red lantern on the gold line**. Left, middle and ri
 
 </details>
 
-## Stuck at Ice Watch?
+## How the bridge works
+
+Each tap moves one column down a space. **Every third tap, lightning hits the gold line.** A red lantern can pass through that line between strikes. Just get it out of the way before the third tap. Blue ice takes one hit, violet ice takes two.
+
+On stage 8 the gold line moves too. Tap the preview in the upper left. The blue outlines show where the next bolt will hit.
+
+| Pick Thunder Bridge | Stage 8 · Look one bolt ahead |
+| --- | --- |
+| ![Thunder Bridge on the Challenges screen](start.png) | ![The gold line and the next strike in blue](ice.png) |
+
+<a name="ice-guard"></a>
+
+## Stage 4 · Ice Watch
 
 Tap the leftmost slot and put **Snowfeather Phoenix** in the lead. Borrow Frostspine Skink and Sparktail Chimes for the other two slots. The Phoenix’s special makes the boss vulnerable. This party took 14.3 seconds to clear the 16-second fight.
 
@@ -48,9 +50,19 @@ Both supports show zero direct damage on the results screen. When a support boos
 | --- | --- |
 | ![Phoenix fighting the first guard](battle.png) | ![The Phoenix dealt 2.64M and won two Starlight Crystals](result.png) |
 
-## Three teams to try
+## Recruit Bellstreak and unlock its shiny form
 
-I used **Tap mode** for these runs. The game handles the tapping. Both your own partners and loaners fight at level 100 with 50 Rebirths and 1,000 base attack. **Bring Bellstreak for stages 16 and 24.** A support slot works.
+Tap a party slot to see the loaners for that fight. Bring Bellstreak to stage 16 and win to add it to your collection. Win stage 24 with Bellstreak to unlock its shiny form. A support slot works for both fights.
+
+| Stage 16 · Recruit Bellstreak | Stage 24 · Unlock its shiny form |
+| --- | --- |
+| ![Bellstreak joins after Chime Chase](partner.png) | ![Shiny Bellstreak after Storm Crossing](shiny.png) |
+
+<a name="teams"></a>
+
+## Loaner teams for all eight boss fights
+
+I used **Tap mode** for these runs. The game handles the tapping. Both your own partners and loaners fight at level 100 with 50 Rebirths and 1,000 base attack.
 
 | Stage | Lead | Support | Star Soul | Seconds |
 |:--|:--|:--|:--|--:|
