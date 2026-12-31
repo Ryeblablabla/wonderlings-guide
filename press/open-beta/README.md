@@ -13,7 +13,7 @@ A pixel art idle RPG for desktop and mobile browsers. Throw a ball to catch a cr
 
 | Launch information | Details |
 |---|---|
-| Opens | December 31, 2026 at **21:00 JST** (12:00 UTC) |
+| Opened | December 31, 2026 at **10:00 UTC** (18:00 Beijing time, 19:00 JST) |
 | Price | Free to play (¥0) |
 | Developer and publisher | 卷死得了工作室 |
 | Platforms | Web browsers on desktop and mobile. Select **Play as Guest** to begin. |

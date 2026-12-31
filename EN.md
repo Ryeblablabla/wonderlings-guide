@@ -10,7 +10,7 @@ Pick a spot in the wild before closing the tab. Your party keeps catching creatu
 
 ## [1.0.0 guide to the new world](field-guide-public.en.md)
 
-At **12:00 UTC on December 31**, use the usual Play button and your existing account to start a new journey. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
+**The new world is open.** Sign in with your usual account and choose a starter. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
 
 [Browse the Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en&from=gh_album26_en) · [Try out a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en&from=gh_album26_en#squad)
 

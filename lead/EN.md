@@ -25,4 +25,4 @@ These screenshots are in Chinese. The level numbers appear just below the portra
 
 One eight-hour run per lineup on a local development save from v0.18.66. Your results will vary with your team, area, weather and game version.
 
-Wonderlings is a free browser RPG in beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. Development, artwork and this guide are AI-assisted.
+Wonderlings is a free browser RPG in open beta. Choose a starter in the new world with your existing account. Your original save remains available for solo play. Development, artwork and this guide are AI-assisted.

@@ -14,5 +14,5 @@
 
 On a desktop browser that supports Document Picture-in-Picture, open the battle window to follow your party in the corner of your screen. These captures replay the same world boss fight in two versions of the floating view. The old view drew the shark alone. In the updated view, you can see the Hydra and the damage from the attack.
 
-卷死得了工作室 · 免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。开发、美术和文字有 AI 辅助。<br>
-Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. AI assisted with development, art and text.
+卷死得了工作室 · 免费公测已开放。原账号在新世界重新选初宠，旧档留在原世界，仍可单人冒险。开发、美术和文字有 AI 辅助。<br>
+Free open beta. Choose a starter in the new world with your existing account. Your original save remains available for solo play. AI assisted with development, art and text.

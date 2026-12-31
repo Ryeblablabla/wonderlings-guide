@@ -2,19 +2,19 @@
 
 **[中文试玩](https://koudaiclick.com/?from=gh_press30cn)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press30en)**　·　[中文手册](../README.md)　·　[English guide](../EN.md)
 
-**像素抓宠放置页游 · 收集 700 多种精灵 · 离线挂机**<br>
-**Browser idle RPG · 700+ creatures to collect · Offline progress**
+**像素抓宠放置页游 · 收集 829 种精灵 · 离线挂机**<br>
+**Browser idle RPG · 829 Bestiary entries · Offline progress**
 
 每种精灵首次收录能拿收藏分，第一次抓到它的闪光形态还能再拿一份。每攒满 25 分，全队攻击就加 2%。进化前后还能同队。
 
 Each new species earns Collection Points. Catch its shiny form to score again. Your whole party gains 2% attack for every 25 points. A creature can fight alongside its own evolution.
 
-[简体中文简介](zh-CN.txt)　·　[繁體中文簡介](zh-Hant.txt)　·　[English press copy](en.txt)
+[公测实机与多语言试玩指南](open-beta/README.md)　·　[简体中文简介](zh-CN.txt)　·　[繁體中文簡介](zh-Hant.txt)　·　[English press copy](en.txt)
 
 [通天塔实机 · 中文 MP4](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/tower/summon-zh.mp4)　·　[Sky Tower gameplay · English MP4](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/tower/summon-en.mp4)　·　[English screenshot](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/play/aim-en.jpg)
 
-**免费内测。** 公测后可留档单人玩，或转生重开参与多人和排名。<br>
-**Free beta.** At launch, keep your save for solo play or start fresh for multiplayer and leaderboards.
+**免费公测已开放。** 原账号在新世界重新选宠，旧档保留在原世界，可继续单人玩。<br>
+**Free open beta.** Choose a starter in the new world. Your old save stays available for solo play in the original world.
 
 开发、美术和翻译有 AI 辅助。AI assisted with development, art and translation.
 

@@ -4,8 +4,8 @@ https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press30en
 
 Creature collecting · Branching evolution · Offline progress
 
-Wonderlings is a pixel art idle RPG for your browser with over 700 creatures to collect. Each new species earns Collection Points. Catch its shiny form to score again. Your whole party gains 2% attack for every 25 points.
+Wonderlings is a pixel art idle RPG for your browser with 829 entries in the Bestiary. Each new species earns Collection Points. Catch its shiny form to score again. Your whole party gains 2% attack for every 25 points.
 
 Evolve a creature and you can bring both forms into the same tower run or world boss fight. Leave your party in the wild and it will keep catching creatures and leveling up for a limited time after you close the tab.
 
-Play the free beta as a guest on desktop or mobile. At launch, keep your save for solo play or start fresh for multiplayer and leaderboards. AI assisted with development, art and translation.
+Play the free open beta as a guest on desktop or mobile. Choose a starter in the new world. Your old save stays available for solo play in the original world. AI assisted with development, art and translation.

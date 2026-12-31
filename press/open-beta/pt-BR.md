@@ -25,9 +25,9 @@ Você pode testar as duas formações antes de criar uma conta. Para levar o tim
 
 ![A equipe de seis enfrenta o chefe do andar 100 da Sky Tower.](06-tower.png)
 
-## Quando começa o beta aberto?
+## O beta aberto já começou
 
-A abertura do novo mundo está prevista para **31 de dezembro de 2026, às 9h de Brasília**. A versão de testes já está disponível de graça. No novo mundo, todos escolhem de novo o primeiro companheiro. O progresso anterior continua disponível no mundo original para jogar a sós.
+O novo mundo abriu em **31 de dezembro de 2026, às 7h de Brasília**. O beta aberto é gratuito. No novo mundo, todos escolhem de novo o primeiro companheiro. O progresso anterior continua disponível no mundo original para jogar a sós.
 
 [Imagens originais e ficha técnica em inglês](README.md) · [Guia do novo mundo em inglês](../../field-guide-public.en.md)
 

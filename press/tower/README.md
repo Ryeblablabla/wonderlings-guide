@@ -36,6 +36,6 @@ Summoning regular Astra keeps all three creatures and costs no materials or Towe
 
 ---
 
-**Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards.** This update arrived on December 26, 2026 in v0.18.41. The clips show the vault action, in-game cinematic and result on a v0.18.49 development save with the tower record and creatures already unlocked. Credit 卷死得了工作室 when using these screenshots or clips for coverage of Wonderlings. Development, art, translation and promotional copy include AI assistance.
+**Free open beta. Choose a starter in the new world with your existing account. Your original save remains available for solo play.** This update arrived on December 26, 2026 in v0.18.41. The clips show the vault action, in-game cinematic and result on a v0.18.49 development save with the tower record and creatures already unlocked. Credit 卷死得了工作室 when using these screenshots or clips for coverage of Wonderlings. Development, art, translation and promotional copy include AI assistance.
 
-**免费内测。公测时可保留原进度继续单人冒险，也可转生重开，参加多人玩法和排名。** 这次召唤更新于 2026 年 12 月 26 日随 v0.18.41 上线。实机使用 v0.18.49 开发存档，预先解锁千层纪录与三只精灵，展示召唤操作、游戏原过场和收录结果。实机图和短片可用于本作报道与收录展示，请署名卷死得了工作室。开发、美术、翻译及宣传文字有 AI 辅助。
+**免费公测已开放。原账号在新世界重新选初宠，旧档留在原世界，仍可单人冒险。** 这次召唤更新于 2026 年 12 月 26 日随 v0.18.41 上线。实机使用 v0.18.49 开发存档，预先解锁千层纪录与三只精灵，展示召唤操作、游戏原过场和收录结果。实机图和短片可用于本作报道与收录展示，请署名卷死得了工作室。开发、美术、翻译及宣传文字有 AI 辅助。

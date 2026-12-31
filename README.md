@@ -10,7 +10,7 @@
 
 ## [1.0.0 公测开荒手册](field-guide-public.md)
 
-**北京时间 12 月 31 日 20:00**，在原来的首页点「进入游戏」，用同一个账号开始新旅程。两边的存档分开保存。想看老伙伴或安吉寄来的内测手帐，随时可以[回到原世界](https://koudaiclick.com/?world=legacy&from=gh_fieldguide)。
+**公测新世界已开放。** 在首页点「进入游戏」，用原账号重新选一只初宠出发。两边的存档分开保存。想看老伙伴或安吉寄来的内测手帐，随时可以[回到原世界](https://koudaiclick.com/?world=legacy&from=gh_fieldguide)。
 
 [查公测图鉴](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh&from=gh_fieldguide)　·　[试配队伍](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh&from=gh_fieldguide#squad)
 

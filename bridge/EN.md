@@ -1,10 +1,10 @@
 # Thunder Bridge · Stage 2 solutions and eight boss teams
 
-**[Play Thunder Bridge · Free beta](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en&page=activities&section=voyage-thunder)** · [中文攻略](README.md) · [Field guide](../EN.md)
+**[Play Thunder Bridge · Free open beta](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_thunder28_en&page=activities&section=voyage-thunder)** · [中文攻略](README.md) · [Field guide](../EN.md)
 
 Wonderlings is a pixel art idle RPG about catching creatures. On Thunder Bridge, lightning strikes every third tap. Line up the ice and keep the red lanterns clear. You can borrow an entire team for the boss fights, even if your starter is still level 1.
 
-New here? Select **Play as Guest**, pick a name and choose a starter. The challenge opens next. If you have a guest save, use the same browser. You can also open **Events → Challenges → Thunder Bridge** in the game.
+New here? Select **Play as Guest**, pick a name and choose a starter. The challenge opens next. If you have a guest save, use the same browser. You can also open **Events → Thunder Bridge** in the game.
 
 [Stage 2 · Lanterns](#lanterns) · [Stage 4 · Ice Watch](#ice-guard) · [All eight boss teams](#teams)
 
@@ -85,8 +85,8 @@ I used **Tap mode** for these runs. The game handles the tapping. Both your own 
 
 These times are for unaided runs. To make a fight easier, solve the optional puzzle first. It cuts each wave’s HP by 15%. You can go back later, turn off the aid and clear each of the eight fights for a gold ticket. Loaners count.
 
-**The first run ends at 16:00 UTC on December 31, 2026.** Clearing stage 16 keeps chapter four open on that save. If you miss the window, you can still play the first four stages and wait for the next free rotation.
+**This run of Thunder Bridge ends on January 31, 2027 at 16:00 UTC.** Clear stage 16 before then to keep the challenge permanently open on that save.
 
-Free beta. At launch, keep your save for solo play or start fresh to join multiplayer and compete on the leaderboards. A fresh character starts the challenges from the beginning.
+Free open beta. Choose a starter in the new world with your existing account. Your original save remains available for solo play. A fresh character starts the challenges from the beginning.
 
 Tested on a fresh development save using the v0.18.96 rules. Screenshots show the Chinese interface. The game is also playable in English. We used AI tools for parts of the code, art and this guide.
