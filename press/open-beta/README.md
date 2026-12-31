@@ -1,5 +1,7 @@
 # Wonderlings · 精灵奇想物语
 
+[Português do Brasil · Como jogar e testar duas equipes](pt-BR.md)
+
 A pixel art idle RPG for desktop and mobile browsers. Throw a ball to catch a creature. After it evolves, both forms can fight side by side. Leave the party in the wild and it can keep catching creatures for a limited time while you’re offline.
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press31_en)** · [Try the six-member party](https://i18n.koudaiclick.com/public/artbook/pokedex-en.html?lang=en#KDJL2-AAF_fwAN__8AF___ACD__wd1__8H8v__zQ) · [Watch the five starters](https://www.youtube.com/watch?v=gEnRYWZJ8nk)
