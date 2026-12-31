@@ -4,6 +4,8 @@
 
 [公测入口](https://koudaiclick.com/public/?lang=zh)　·　[精灵图鉴](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh)　·　[试配队伍](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#squad)　·　[English](field-guide-public.en.md)
 
+[查闪光编号](shiny/README.md) · 打开游戏里的「图鉴 → 筛选 → 闪光」，点开一只，看照片左上角。
+
 ## 我内测时的伙伴还在吗？
 
 还在。用原账号登录，回[内测旧世界](https://koudaiclick.com/?world=legacy&lang=zh)就能看以前的伙伴、继续个人冒险。旧世界停止内容更新，不参加新榜排名、换牌、世界首领等多人玩法。

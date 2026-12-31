@@ -4,6 +4,8 @@
 
 [New world](https://koudaiclick.com/public/en.html?lang=en) · [Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en) · [Build a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en#squad) · [中文](field-guide-public.md)
 
+[Find your shiny number](shiny/EN.md) · Open **Bestiary → Filter → Shiny**, then check the top left of the portrait.
+
 ## Where are my beta companions?
 
 Sign in with your original account and visit the [closed-beta world](https://koudaiclick.com/en.html?world=legacy&lang=en). Your companions are there, and you can still play solo. That world will receive no more content updates. Its teams cannot enter the new rankings, trade cards or join multiplayer activities such as world raids.

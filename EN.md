@@ -8,6 +8,10 @@ I built Wonderlings in my spare time, inspired by two browser games, 《口袋�
 
 Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
+## [Which Leaf Bomu came first?](shiny/EN.md)
+
+Both are Bestiary entry **013**. The little red label on the picture shows the order in which players got the shiny. [Compare the two demo saves](shiny/EN.md).
+
 ## [1.0.0 guide to the new world](field-guide-public.en.md)
 
 **The new world is open.** Sign in with your usual account and choose a starter. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
