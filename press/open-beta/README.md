@@ -6,8 +6,11 @@ A pixel art idle RPG for desktop and mobile browsers. Throw a ball to catch a cr
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press31_en)** · [Try the six-member party](https://i18n.koudaiclick.com/public/artbook/pokedex-en.html?lang=en#KDJL2-AAF_fwAN__8AF___ACD__wd1__8H8v__zQ) · [Watch the five starters](https://www.youtube.com/watch?v=gEnRYWZJ8nk)
 
-![The player lines up a catch in the Training Grounds.](01-catch.jpg)
-[Download original](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/open-beta/01-catch.jpg) · The player lines up a catch in the Training Grounds.
+[![Catch a Beanling Drake, fight on Floor 100 and see what the party found offline.](catch-and-climb.gif)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press_clip01)
+
+[Play as Guest](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press_clip01) · [Download the 11-second gameplay clip (MP4, 1080p)](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/open-beta/catch-and-climb.mp4)
+
+Recorded on local development saves in the English 1.0.5 web build. The clip uses in-game sound effects.
 
 ## Open beta
 
@@ -31,6 +34,11 @@ The key art and all six screenshots are 1920 × 1080. The English screenshots co
 [Download key art](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/banner.jpg) · [Chinese store page on TapTap](https://www.taptap.cn/app/1167888) · [English field guide](../../field-guide-public.en.md)
 
 ![Wonderlings key art](../brand/banner.jpg)
+
+### A first catch
+
+![The player lines up a catch in the Training Grounds.](01-catch.jpg)
+[Download original](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/open-beta/01-catch.jpg) · The player lines up a catch in the Training Grounds.
 
 ### A new teammate
 
