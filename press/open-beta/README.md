@@ -1,6 +1,6 @@
 # Wonderlings · 精灵奇想物语
 
-[繁體中文 · 公測試玩與雙人戰報](zh-Hant.md) · [Português do Brasil · Como jogar e testar duas equipes](pt-BR.md)
+[日本語 · 小窓で遊ぶには](ja.md) · [繁體中文 · 公測試玩與雙人戰報](zh-Hant.md) · [Português do Brasil · Como jogar e testar duas equipes](pt-BR.md)
 
 A pixel art idle RPG for desktop and mobile browsers. Throw a ball to catch a creature. After it evolves, both forms can fight side by side. Leave the party in the wild and it can keep catching creatures for a limited time while you’re offline.
 
