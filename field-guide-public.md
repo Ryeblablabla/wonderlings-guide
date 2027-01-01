@@ -4,6 +4,8 @@
 
 [公测入口](https://koudaiclick.com/public/?lang=zh)　·　[精灵图鉴](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh)　·　[试配队伍](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#squad)　·　[English](field-guide-public.en.md)
 
+[神墓首通图解](first-tomb/README.md) · 打完巨石山脉先看编排。两条职业或族群羁绊，能让首通的守卫和首领少八成血。
+
 [查闪光编号](shiny/README.md) · 打开游戏里的「图鉴 → 筛选 → 闪光」，点开一只，看照片左上角。
 
 ## 我内测时的伙伴还在吗？

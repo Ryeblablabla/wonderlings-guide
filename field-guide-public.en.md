@@ -4,6 +4,8 @@
 
 [New world](https://koudaiclick.com/public/en.html?lang=en) · [Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en) · [Build a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en#squad) · [中文](field-guide-public.md)
 
+[King Isu’s Tomb in four screenshots](first-tomb/EN.md) · Check your party before you enter. Two active job or clan bonds cut enemy HP by 80% until your first clear.
+
 [Find your shiny number](shiny/EN.md) · Open **Bestiary → Filter → Shiny**, then check the top left of the portrait.
 
 ## Where are my beta companions?

@@ -8,6 +8,10 @@ I built Wonderlings in my spare time, inspired by two browser games, 《口袋�
 
 Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
+## [Cut enemy HP by 80% in King Isu’s Tomb](first-tomb/EN.md)
+
+Clear the tomb to unlock world bosses. [Preview this team](https://i18n.koudaiclick.com/public/artbook/pokedex-en.html?lang=en#KDJL2-AC18vwAgRaMAErKjAA1edQhhm3VG) to see which two bonds did the trick.
+
 ## [Which Leaf Bomu came first?](shiny/EN.md)
 
 Both are Bestiary entry **013**. The little red label on the picture shows the order in which players got the shiny. [Compare the two demo saves](shiny/EN.md).
