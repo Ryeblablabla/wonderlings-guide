@@ -1,40 +1,36 @@
-# Where should I leave my party for eight hours?
+# Eight hours offline. Where should I leave my party?
 
-[Play Wonderlings](https://i18n.koudaiclick.com/en.html?lang=en&from=guide_maps26_en) · [Field guide](../EN.md) · [中文攻略](README.md)
+**Fae Woods for levels. Boulder Range for a bigger Bestiary.** Gold Bomu reached level 66 in the woods and only 48 in the mountains. But the mountain run took our Bestiary from 10 species to 32.
 
-For this party, **Fae Woods** gave the most gold and the biggest level gains. **Boulder Range** filled the most pages in the Bestiary.
+[Play Wonderlings free](https://i18n.koudaiclick.com/en.html?lang=en&from=guide_maps01_en) · [Field guide](../EN.md) · [中文攻略](README.md)
 
-I made four copies of a development save just after clearing Tidal Cliffs. Each had a level 14 Gold Bomu, a level 12 Beanling Drake and nine species in the Bestiary. I switched off automatic travel, picked a different area for each copy and left them all offline for eight hours.
+## 10,761 wins and no new wild species?
 
-| Area | Wins | Gold | Crystals | Gold Bomu | Beanling Drake | New entries |
-|---|---:|---:|---:|---:|---:|---:|
-| Training Grounds | 8,970 | 127,706 | 7,185 | Lv. 60 | Lv. 51 | 10 (0 + 10) |
-| Fae Woods | 8,923 | 259,161 | 7,044 | Lv. 79 | Lv. 67 | 20 (8 + 12) |
-| Tidal Cliffs | 2,985 | 155,277 | 5,346 | Lv. 65 | Lv. 55 | 17 (5 + 12) |
-| Boulder Range | 1,276 | 233,464 | 7,720 | Lv. 54 | Lv. 46 | 31 (14 + 17) |
+At the Training Grounds, we caught a shiny Gold Bomu. We already had the regular one. All ten new Bestiary entries came from automatic evolution.
 
-In the last column, the numbers in parentheses are new catches plus new forms from automatic evolution.
+At Boulder Range, the team won just 919 fights and caught 12 new species. Ten more evolved, bringing the total to **22 new entries**.
 
-**Boulder Range had the fewest wins but the most new entries.** The reward screen showed 14 new companions. Our Bestiary went from nine species to 40. The other 17 entries came from evolutions.
+| Area | Wins | Caught + evolved | New entries | Final levels | Gold |
+|---|---:|---:|---:|---:|---:|
+| Training Grounds | 10,761 | 0 + 10 | **+10** | 63 / 54 | 150,370 |
+| Fae Woods | 5,210 | 8 + 12 | **+20** | 66 / 57 | 146,792 |
+| Tidal Cliffs | 2,233 | 5 + 12 | **+17** | 58 / 50 | 112,640 |
+| Boulder Range | 919 | 12 + 10 | **+22** | 48 / 41 | 191,996 |
 
-The Training Grounds gave us no new wild species. We still picked up ten evolutions, a shiny Gold Bomu and a shiny Leaf Bomu. The shiny variants didn’t count as new species.
-
-## What are you missing?
-
-- We found Mossbell Fawn and Honeybud in **Fae Woods**. At level 12, the fawn can evolve into Wellspring Deer.
-- For a creature that lives at **Tidal Cliffs**, check the current encounter list before moving on. It changes throughout the day.
-- Our party had just reached **Boulder Range**. If you’ve already filled in those pages, a second night there may look very different.
+Check **Local wildlife** for gaps in your collection, pick an area, then turn off **Auto-travel**. If you already have most of the creatures there, a different map may be a better bet.
 
 ## In-game results
 
 | Training Grounds | Fae Woods |
 |---|---|
-| [![Training Grounds after eight hours](training-en.png)](training-en.png) | [![Gold Bomu reached level 79 in Fae Woods](forest-en.png)](forest-en.png) |
+| <a href="training-jan-en.png"><img src="training-jan-en.png" width="315" alt="Training Grounds"/></a> | <a href="forest-jan-en.png"><img src="forest-jan-en.png" width="315" alt="Fae Woods"/></a> |
 | **Tidal Cliffs** | **Boulder Range** |
-| [![Five new catches at Tidal Cliffs](coast-en.png)](coast-en.png) | [![Fourteen new catches in Boulder Range](mountains-en.png)](mountains-en.png) |
+| <a href="coast-jan-en.png"><img src="coast-jan-en.png" width="315" alt="Tidal Cliffs"/></a> | <a href="mountains-jan-en.png"><img src="mountains-jan-en.png" width="315" alt="Boulder Range"/></a> |
 
-[Download the results](eight-hours.csv) · [Pick your next area](https://i18n.koudaiclick.com/en.html?lang=en&from=guide_maps26_en)
+The levels above are for Gold Bomu and Beanling Drake, in that order. The “leveled up” count in the game includes creatures you already own. For new entries, we compared the Bestiary before and after each run.
 
-One run per area, December 26, 2026. Each local v0.18.34 test save used the same eight-hour window. All four crystal totals include 1,500 from three meteor showers. Your starting collection, the weather and your team will affect what you find.
+[Download the numbers](eight-hours.csv) · [Pick a map](https://i18n.koudaiclick.com/en.html?lang=en&from=guide_maps01_en) · [Next up, King Isu’s Tomb](../first-tomb/EN.md)
 
-Play as a guest in a desktop or mobile browser. **Free open beta. Choose a starter in the new world with your existing account. Your original save remains available for solo play.** Game and field guide by 卷死得了工作室. AI assisted with development, art and localization.
+On January 1, 2027, we simulated the same eight-hour window once per map in the open beta, v1.0.28. Each run started from a copy of the same local save, with Gold Bomu at level 15 and Beanling Drake at 12. Each crystal total includes 1,800 from three meteor showers. Results depend on your party, collection and encounters. [See the earlier closed beta runs](https://github.com/Ryeblablabla/wonderlings-guide/blob/a182ab66b6e7fe570ec54b368ea6a6ccda098d0e/overnight/EN.md)
+
+Play as Guest on desktop or mobile. Made by 卷死得了工作室 with AI assistance for development, artwork and translation.

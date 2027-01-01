@@ -26,13 +26,13 @@
 
 新阵容从五格起步，部分伙伴占两格，凑齐扩编搭档可上第六格。通天塔首次通过第 500 层会留下队伍合影，下一层就从 501 层接着打，之后可以一直往上走。卡在镇界战时，先看[第 50、100、150 和 500 层的打法](field-guide-public.md)。[English guide](field-guide-public.en.md)
 
-下面的实机录像来自内测，公测数值以新版手册和游戏内图鉴为准。
+左图和后面的旧录像保留了内测时的画面，右图是这次公测的结算。
 
 | 手动瞄准，松手扔球 | 离线回来，看看抓到了谁 |
 | --- | --- |
-| [![野外投球](press/play/aim-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) | [![巨石山脉的离线结算](overnight/mountains-zh.png)](overnight/README.md) |
+| [![野外投球](press/play/aim-zh.jpg)](https://koudaiclick.com/?from=gh_album26_zh) | <a href="overnight/README.md"><img src="overnight/mountains-jan-zh.jpg" alt="巨石山脉的离线结算" width="232"/></a> |
 
-上图来自两个开发存档。右图这趟离线 8 小时，抓到 14 只新伙伴。[同一队伍换四张地图，看看收益差多少](overnight/README.md#看游戏里的结算)。
+巨石山脉挂了 8 小时，抓到 12 种新伙伴，自动进化又开了 10 格图鉴。[练级和补图鉴，挂哪张图更合算？](overnight/README.md)
 
 [通天塔实机](press/tower/README.md)　·　[换主战对练级的影响](lead/README.md)　·　[借将挑战](bridge/README.md)　·　[初遇合影](press/play/album-zh.jpg)　·　[初宠照片](press/play/starter-zh.jpg)
 

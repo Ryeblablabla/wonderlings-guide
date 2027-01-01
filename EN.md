@@ -24,13 +24,13 @@ Both are Bestiary entry **013**. The little red label on the picture shows the o
 
 You start with five team slots. Some companions use two slots. Pair up the right companions to unlock a sixth. Your first clear of Floor 500 saves a team photo. Continue to Floor 501 and keep climbing as far as you can. See the [team examples for Floors 50, 100, 150 and 500](field-guide-public.en.md). [中文公测手册](field-guide-public.md)
 
-The videos below show the closed beta. See the new guide and in-game Bestiary for current rules.
+The catch on the left and the older clips below are from the closed beta. The rewards on the right are from the open beta.
 
 | Aim and release to throw | See who joined while you were away |
 | --- | --- |
-| [![A throw at the Training Grounds](press/play/aim-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) | [![Offline rewards from Boulder Range](overnight/mountains-en.png)](overnight/EN.md) |
+| [![A throw at the Training Grounds](press/play/aim-en.jpg)](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en) | <a href="overnight/EN.md"><img src="overnight/mountains-jan-en.png" alt="Offline rewards from Boulder Range" width="232"/></a> |
 
-These screenshots come from two development saves. In the run on the right, eight hours at Boulder Range brought in 14 new companions. [Compare the same party across four areas](overnight/EN.md).
+At Boulder Range, our party caught 12 new species in eight hours. Ten more came from automatic evolution. [Compare all four maps for leveling and collecting.](overnight/EN.md)
 
 [Sky Tower footage](press/tower/README.md) · [Choosing a lead](lead/EN.md) · [Borrowing a team](bridge/EN.md) · [First catch photo](press/play/album-en.jpg) · [Starter photo](press/play/starter-en.jpg)
 
