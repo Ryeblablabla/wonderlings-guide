@@ -12,6 +12,12 @@ A pixel art idle RPG for desktop and mobile browsers. Throw a ball to catch a cr
 
 Recorded on local development saves in the English 1.0.5 web build. The clip uses in-game sound effects.
 
+## Cover and trailer
+
+[Download the journal cover · PNG · 1600 × 1092 · 1.93 MB](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/brand/wonderlings-journal.png) · [Open beta gameplay on YouTube](https://www.youtube.com/watch?v=QkKk3mWcyjo)
+
+The cover uses the original Chinese title, 精灵奇想物语. The English title is **Wonderlings**. The clip shows a wild catch, a change of party leader and what the team brought back while offline.
+
 ## Open beta
 
 | Launch information | Details |
