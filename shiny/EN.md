@@ -12,6 +12,8 @@ These two local demo saves both have a shiny **`#013` Leaf Bomu**. The one on th
 
 **`#013` is the Bestiary number.** The red label gives the order in which players first got this shiny. Each species has its own sequence. Getting another shiny Leaf Bomu on the same save keeps your number and leaves the next number for someone else.
 
+[Shiny hunting with an empty slot](../shiny-teams/EN.md)
+
 [Play as a guest](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_shiny31_en) · [Find the five starters](../EN.md#which-starter-should-i-pick) · [Open beta guide](../field-guide-public.en.md)
 
 Recorded on local development saves in the 1.0.12 web build. Game and guide by 卷死得了工作室, with AI assistance for development, art and translation.

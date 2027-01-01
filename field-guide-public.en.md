@@ -25,6 +25,8 @@ Open Angie’s letter in the original world's camp mailbox to read your beta jou
 
 **Taking your team into the game?** Copy a team code in the Bestiary and preview it in the game. It carries your members, Lead and positions. Choose your Star Soul in the game, even if the code you originally imported into the Bestiary included one.
 
+[Shiny hunting with an empty slot](shiny-teams/EN.md)
+
 ## Stuck in the Sky Tower?
 
 Every tenth floor has a gate and every fiftieth a Realm Gate. When you first clear Floor 500, the game saves a team photo and takes you straight to Floor 501. You can keep climbing indefinitely. If you leave, resume on the first uncleared floor.

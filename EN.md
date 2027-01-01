@@ -12,6 +12,8 @@ Pick a spot in the wild before closing the tab. Your party keeps catching creatu
 
 Clear the tomb to unlock world bosses. [Preview this team](https://i18n.koudaiclick.com/public/artbook/pokedex-en.html?lang=en#KDJL2-AC18vwAgRaMAErKjAA1edQhhm3VG) to see which two bonds did the trick.
 
+**[Shiny hunting with an empty slot](shiny-teams/EN.md)**
+
 ## [Which Leaf Bomu came first?](shiny/EN.md)
 
 Both are Bestiary entry **013**. The little red label on the picture shows the order in which players got the shiny. [Compare the two demo saves](shiny/EN.md).

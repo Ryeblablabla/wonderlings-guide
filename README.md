@@ -12,6 +12,8 @@
 
 过了这关就能打世界首领。[打开五只精灵的试配](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#KDJL2-AC18vwAgRaMAErKjAA1edQhhm3VG)，看看这队怎么凑出两条羁绊。
 
+**[刷闪光，第五格留空还是放元龙蛋？](shiny-teams/README.md)**
+
 ## [闪光精灵，全服第几只？](shiny/README.md)
 
 [![两份演示图鉴里的闪光绿波姆，左边是全服首只，右边是全服第 2 只](shiny/comparison.jpg)](shiny/README.md)
