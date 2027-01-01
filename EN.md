@@ -8,6 +8,8 @@ I built Wonderlings in my spare time, inspired by two browser games, 《口袋�
 
 Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
+[Send a boss to another player with a Monster Watch](watch-duel/EN.md)
+
 ## [Cut enemy HP by 80% in King Isu’s Tomb](first-tomb/EN.md)
 
 Clear the tomb to unlock world bosses. [Preview this team](https://i18n.koudaiclick.com/public/artbook/pokedex-en.html?lang=en#KDJL2-AC18vwAgRaMAErKjAA1edQhhm3VG) to see which two bonds did the trick.

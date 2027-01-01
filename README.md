@@ -8,6 +8,8 @@
 
 在野外选好地图，关掉网页也能继续抓宠、练级，离线收益有时限。手机、电脑都能点「直接试玩」。
 
+[怪物手表双屏实机，30 秒的悬赏归谁？](watch-duel/README.md)
+
 ## [首通神墓，怎么让敌人少八成血？](first-tomb/README.md)
 
 过了这关就能打世界首领。[打开五只精灵的试配](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#KDJL2-AC18vwAgRaMAErKjAA1edQhhm3VG)，看看这队怎么凑出两条羁绊。
