@@ -1,8 +1,14 @@
-# 《精灵奇想物语》· 卖假货的车夫也有血条
+# 《精靈奇想物語》Wonderlings · 月下黑商
 
-[中文试玩](https://koudaiclick.com/?from=press_hawker27) · [Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=press_hawker27_en) · [12 秒实机 / Gameplay MP4](wonderlings-moonlit.mp4) · [横屏战斗原帧](battle-wide.jpg)
+**[免費玩公測版](https://koudaiclick.com/?from=gh_hawker_tw01)**　·　[繁中上手指南](../open-beta/zh-Hant.md)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=press_hawker27_en)
 
-像素抓宠 · 分支进化 · 离线挂机 · 多人野外奇遇
+像素放置抓寵 RPG。手機或電腦開啟網頁，點「直接试玩」選第一隻夥伴。遊戲介面為簡體中文或英文。
+
+**12 月 31 日已開放公測。** 報導中的刪檔說明來自內測時期。原帳號可以在新世界重新出發，也可以回原世界單人遊玩，看看以前養的精靈。
+
+[看 12 秒實機](wonderlings-moonlit.mp4) · [簡中網頁版](https://koudaiclick.com/?from=press_hawker27) · [橫向戰鬥畫面](battle-wide.jpg)
+
+## 卖假货的车夫也有血条
 
 拆出假的转生怀表，手里只剩一块不能用的表。点「含泪收下」认栽，或选「当场算账」，让自己的精灵直接在野外和风沙小豺交手。
 
