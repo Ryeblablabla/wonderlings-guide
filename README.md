@@ -4,6 +4,8 @@
 
 **[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)**　·　[English guide](EN.md)　·　[媒体素材](press/README.md)
 
+**[自己扔球怎么开？第一次选宠、手投和游客存档](first-throw/README.md)**
+
 **[永夜古堡什么时候开船？看 40 分钟登岛时间表和 8 只精灵的去处](night-ferry/README.md)**
 
 **[新号也能领 900 星钻，三张图找到补偿信](inbox/README.md)**

@@ -4,6 +4,8 @@
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
 
+**[Choose a starter, throw a Star Ball and keep your guest save](first-throw/EN.md)**
+
 **[Evernight Castle ferry times in UTC and where to find all eight creatures](night-ferry/EN.md)**
 
 **[Claim 900 Star Gems in Camp. New and guest players qualify too.](inbox/EN.md)**
