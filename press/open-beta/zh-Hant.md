@@ -39,7 +39,7 @@
 
 ## 五個位置，怎麼帶六隻精靈？
 
-公測圖鑑收錄 829 種精靈。可以直接用瀏覽器試排下面兩支隊伍。
+公測圖鑑收錄 837 種精靈。可以直接用瀏覽器試排下面兩支隊伍。
 
 - [五隻波姆](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#KDJL2-AAF_fwAN__8AF___ACD__wAq__-B)剛好占滿五格。
 - [四隻波姆加上凱旋木馬和鐘點咩](https://koudaiclick.com/public/artbook/pokedex.html?lang=zh#KDJL2-AAF_fwAN__8AF___ACD__wd1__8H8v__zQ)。把土波姆換成凱旋木馬，再配上鐘點咩，兩隻一起上場就能多開一格。

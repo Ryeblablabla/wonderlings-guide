@@ -4,7 +4,9 @@
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
 
-I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with 829 entries in the 1.0.0 Bestiary. Shiny forms count separately, and a creature can fight alongside its own evolution.
+**[Claim 900 Star Gems in Camp. New and guest players qualify too.](inbox/EN.md)**
+
+I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with 837 entries in the web Bestiary, including eight from Evernight Castle. Shiny forms count separately, and a creature can fight alongside its own evolution.
 
 Pick a spot in the wild before closing the tab. Your party keeps catching creatures and leveling up for a limited time. Choose **Play as Guest** on desktop or mobile to get started.
 
@@ -20,7 +22,7 @@ Clear the tomb to unlock world bosses. [Preview this team](https://i18n.koudaicl
 
 Both are Bestiary entry **013**. The little red label on the picture shows the order in which players got the shiny. [Compare the two demo saves](shiny/EN.md).
 
-## [1.0.0 guide to the new world](field-guide-public.en.md)
+## [A guide to the new world](field-guide-public.en.md)
 
 **The new world is open.** Sign in with your usual account and choose a starter. Your two saves stay separate. [Visit the original world](https://koudaiclick.com/en.html?world=legacy&lang=en&from=gh_album26_en) to see your companions and read Angie’s journal in the camp mailbox.
 

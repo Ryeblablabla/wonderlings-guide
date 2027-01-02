@@ -4,7 +4,9 @@
 
 **[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)**　·　[English guide](EN.md)　·　[媒体素材](press/README.md)
 
-这是我业余做的放置页游，灵感来自《口袋精灵2》和《PokeCatch》。1.0.0 图鉴收录了 829 种精灵。普通和闪光分开计分，进化前后还能一起上场。
+**[新号也能领 900 星钻，三张图找到补偿信](inbox/README.md)**
+
+这是我业余做的放置页游，灵感来自《口袋精灵2》和《PokeCatch》。网页版图鉴里有 837 种精灵，其中 8 种在永夜古堡。普通和闪光分开计分，进化前后还能一起上场。
 
 在野外选好地图，关掉网页也能继续抓宠、练级，离线收益有时限。手机、电脑都能点「直接试玩」。
 
@@ -22,7 +24,7 @@
 
 [看 15 秒实机](shiny/shiny.mp4) · 两份本地存档演示。公测网页版打开「图鉴」，点「筛选」里的「闪光」，就能查看自己收集到的编号。
 
-## [1.0.0 公测开荒手册](field-guide-public.md)
+## [公测开荒手册](field-guide-public.md)
 
 **公测新世界已开放。** 在首页点「进入游戏」，用原账号重新选一只初宠出发。两边的存档分开保存。想看老伙伴或安吉寄来的内测手帐，随时可以[回到原世界](https://koudaiclick.com/?world=legacy&from=gh_fieldguide)。
 

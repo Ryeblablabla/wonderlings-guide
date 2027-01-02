@@ -4,6 +4,8 @@
 
 [New world](https://koudaiclick.com/public/en.html?lang=en) · [Bestiary](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en) · [Build a team](https://koudaiclick.com/public/artbook/pokedex-en.html?lang=en#squad) · [中文](field-guide-public.md)
 
+**[Claim 900 Star Gems in Camp. New and guest players qualify too.](inbox/EN.md)**
+
 [King Isu’s Tomb in four screenshots](first-tomb/EN.md) · Check your party before you enter. Two active job or clan bonds cut enemy HP by 80% until your first clear.
 
 [Find your shiny number](shiny/EN.md) · Open **Bestiary → Filter → Shiny**, then check the top left of the portrait.
@@ -44,7 +46,7 @@ From Floor 501, earn one Tower Token per new clear. Add 10 tokens at a gate or 7
 
 ## Getting your first golden hammer
 
-Visit the golden egg stand under Events. The event ends at **16:00 UTC on January 13, 2027** (midnight on January 14 in Beijing). Defeat 100 opponents in the wild or in dungeons for your first hammer and another 200 for your second, for a total of 300. Offline wild victories count. World raids, the Sky Tower, the Jackal chase and practice battles do not. The cost of each hammer doubles up to 120,000 victories per hammer.
+Visit the golden egg stand under Events. The event ends at **16:00 UTC on January 27, 2027** (midnight on January 28 in Beijing). Defeat 100 opponents in the wild or in dungeons for your first hammer and another 200 for your second, for a total of 300. Offline wild victories count. World raids, the Sky Tower, the Jackal chase and practice battles do not. The cost of each hammer doubles up to 120,000 victories per hammer.
 
 You can earn 30 hammers and smash one egg per round. You’ll have all four regular companions by smash 20. Each of Professor Wang and Croco Tycoon can appear as a Shiny starting the round after you collect its regular form. Check the countdown. Unspent hammers expire without compensation.
 

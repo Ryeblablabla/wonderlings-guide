@@ -60,9 +60,9 @@ The key art and all six screenshots are 1920 × 1080. The English screenshots co
 
 ### The Bestiary
 
-[Download original](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/open-beta/04-bestiary.png) · The public world has 829 entries, including evolutions and tower rewards.
+[Download original](https://raw.githubusercontent.com/Ryeblablabla/wonderlings-guide/main/press/open-beta/04-bestiary.png) · This launch screenshot shows 829 entries. The current web Bestiary has 837, including eight from Evernight Castle.
 
-![The public world has 829 entries, including evolutions and tower rewards.](04-bestiary.png)
+![This launch screenshot shows 829 entries. The current web Bestiary has 837, including eight from Evernight Castle.](04-bestiary.png)
 
 ### Team preview
 

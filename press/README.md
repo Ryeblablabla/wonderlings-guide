@@ -2,8 +2,8 @@
 
 **[中文试玩](https://koudaiclick.com/?from=gh_press30cn)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_press30en)**　·　[中文手册](../README.md)　·　[English guide](../EN.md)
 
-**像素抓宠放置页游 · 收集 829 种精灵 · 离线挂机**<br>
-**Browser idle RPG · 829 Bestiary entries · Offline progress**
+**像素抓宠放置页游 · 收集 837 种精灵 · 离线挂机**<br>
+**Browser idle RPG · 837 Bestiary entries · Offline progress**
 
 每种精灵首次收录能拿收藏分，第一次抓到它的闪光形态还能再拿一份。每攒满 25 分，全队攻击就加 2%。进化前后还能同队。
 
