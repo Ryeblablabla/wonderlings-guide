@@ -4,6 +4,8 @@
 
 **[中文试玩](https://koudaiclick.com/?from=gh_fieldguide)　·　[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)**　·　[English guide](EN.md)　·　[媒体素材](press/README.md)
 
+**[永夜古堡什么时候开船？看 40 分钟登岛时间表和 8 只精灵的去处](night-ferry/README.md)**
+
 **[新号也能领 900 星钻，三张图找到补偿信](inbox/README.md)**
 
 这是我业余做的放置页游，灵感来自《口袋精灵2》和《PokeCatch》。网页版图鉴里有 837 种精灵，其中 8 种在永夜古堡。普通和闪光分开计分，进化前后还能一起上场。

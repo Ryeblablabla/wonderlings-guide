@@ -4,6 +4,8 @@
 
 **[Play in English](https://i18n.koudaiclick.com/en.html?lang=en&from=gh_album26_en)** · [中文攻略](README.md) · [中文版游戏](https://koudaiclick.com/?from=gh_fieldguide) · [Press kit](press/README.md)
 
+**[Evernight Castle ferry times in UTC and where to find all eight creatures](night-ferry/EN.md)**
+
 **[Claim 900 Star Gems in Camp. New and guest players qualify too.](inbox/EN.md)**
 
 I built Wonderlings in my spare time, inspired by two browser games, 《口袋精灵2》 and PokeCatch. It’s a pixel art idle RPG with 837 entries in the web Bestiary, including eight from Evernight Castle. Shiny forms count separately, and a creature can fight alongside its own evolution.
